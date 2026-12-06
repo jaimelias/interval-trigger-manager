@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "webpack",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "webpack-cli": "^7.2.3"
+  }
+}
